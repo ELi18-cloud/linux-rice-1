@@ -1,3 +1,5 @@
+![eyecandy](Previews/eyecandy.png)
+
 # Stuff I used (you need):
 - Fedora Workstation 45
 - Swayfx
