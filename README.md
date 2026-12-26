@@ -41,6 +41,7 @@ Now copy all of the config folders in except for Rofi. For Rofi you will need to
 chmod +x .config/rofi/launchers/type-2/launcher.sh
 chmod +x .config/rofi/launchers/type-2/powermenu.sh
 ```
+To complete the set up you need to copy the wallpapers folder into your Pictures folder. Restart your computer and choose sway as your session. Ideally nothing is broken and you load into a beautiful desktop.  
 
 # Shortcuts
 - Super + b => Opens Zen Browser (installed with flatpak)
