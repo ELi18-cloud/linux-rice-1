@@ -1,4 +1,7 @@
 ![eyecandy](Previews/eyecandy.png)
+![blank](Previews/blank.png)
+![launcher](Previews/launcher.png)
+
 
 # Stuff I used (you need):
 - Fedora Workstation 45
