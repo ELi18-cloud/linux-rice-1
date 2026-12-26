@@ -17,7 +17,7 @@
 - Cava
 - Sway Things
 
-#Install on Fedora
+# Install on Fedora
 I only have a tutorial to install on Fedora however the process on other distros should be very similar if not the same.
 ```
 sudo dnf copr enable swayfx/swayfx
@@ -37,7 +37,7 @@ chmod +x .config/rofi/launchers/type-2/launcher.sh
 chmod +x .config/rofi/launchers/type-2/powermenu.sh
 ```
 
-#Shortcits
+# Shortcuts
 - Super + b => Opens Zen Browser (installed with flatpak)
 - Super + t => Opens Alacritty
 - Super + r => Opens Launcher
