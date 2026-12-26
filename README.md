@@ -1,6 +1,7 @@
 # Stuff I used (you need):
 - Fedora Workstation 45
 - Sway
+- Rofi
 - Swaylock
 - SwayOSD
 - Waybar
