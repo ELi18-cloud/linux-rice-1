@@ -1,0 +1,38 @@
+[general]
+# Automatically apply changes upon saving
+live_config_reload = true
+
+# Import external files (such as color themes)
+import = [
+    "~/.config/alacritty/themes/themes/tokyo_night.toml"
+]
+
+[window]
+# Add breathing room around terminal text
+padding = { x = 20, y = 20 }
+
+# Background transparency (0.0 = fully transparent, 1.0 = opaque)
+opacity = 0.92
+
+# Enable background blur (supported on macOS and KDE Plasma Wayland)
+blur = true
+
+# Hide title bar buttons ("full", "none", "transparent", or "buttonless" on macOS)
+decorations = "buttonless"
+
+[font]
+size = 14.0
+
+[font.normal]
+family = "JetBrainsMono Nerd Font"
+style = "Regular"
+
+[cursor]
+style = { shape = "Beam", blinking = "On" }
+
+[scrolling]
+history = 10000
+
+[colors.primary]
+
+background = "#000000"
