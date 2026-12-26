@@ -19,7 +19,7 @@
 
 #Install on Fedora
 I only have a tutorial to install on Fedora however the process on other distros should be very similar if not the same.
-`sudo dnf copr enable swayfx/swayfx
+```sudo dnf copr enable swayfx/swayfx
 sudo dnf install swayfx
 sudo dnf install rofi waybar dunst alacritty
 dnf copr enable erikreider/swayosd
@@ -27,11 +27,11 @@ dnf install swayosd
 git clone --depth=1 https://github.com/adi1090x/rofi.git
 cd rofi
 chmod +x setup.sh
-./setup.sh`
+./setup.sh```
 
 Now copy all of the config folders in except for Rofi. For Rofi you will need to go into the already created directory and replace all the files with the files in my Rofi config. The files aren't automatically executable so it will need to be done manually. 
-`chmod +x .config/rofi/launchers/type-2/launcher.sh
-chmod +x .config/rofi/launchers/type-2/powermenu.sh`
+```chmod +x .config/rofi/launchers/type-2/launcher.sh
+chmod +x .config/rofi/launchers/type-2/powermenu.sh```
 
 #Shortcits
 Super + b => Opens Zen Browser (installed with flatpak)
